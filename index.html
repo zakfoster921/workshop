@@ -89,12 +89,12 @@ function render(c){
   <section>
     <div><p class="mono title">${esc(title)}</p><p class="mono by">with ${esc(who)}</p></div>
     <h1 class="mono">${rich(one('tagline'))}</h1>
-    <div><p class="text mono date"><a href="#time-zones">${esc(one('date'))}</a></p><p class="text">${rich(one('price'))}</p></div>
+    <div><p class="text mono date"><a href="#time-zones">${esc(one('date'))}</a></p>${paras('price','text')}</div>
     ${join}
     ${art('hero.jpg', title, 'below', -1)}
   </section>
   <section>${paras('description','text lead')}${art('heart.jpg','Artwork','below',1.2)}</section>
-  <section><h2>What you'll learn:</h2>${list('learn')}</section>
+  <section><h2>What you'll learn:</h2>${list('learn')}${art('medallion.jpg','Artwork','below',-1)}</section>
   <section><h2>How you'll grow:</h2>${list('grow')}</section>
   <section>${art('tamaqua.jpg','Artwork','above',-.8)}<h2>This workshop is perfect for you if you:</h2>${list('perfect for you')}</section>
   <section>${join}</section>

@@ -10,13 +10,13 @@ EVERYDAY ABSTRACTION
 Barbara Campbell Thomas
 
 == tagline
-Art is all around you
+Art is all around you ✨
 
 == date
-Thursday, December 17, 2026, 9 AM Central
+Thu Dec 17 @ 9 am CT
 
 == price
-**$10** gets you in the workshop + a **whole month of NOOK**
+// optional line under the date, leave empty to hide it
 
 == button
 Join the NOOK today
