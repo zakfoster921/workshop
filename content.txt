@@ -1,0 +1,81 @@
+// THIS IS THE ONLY FILE YOU EDIT EACH MONTH
+// Keep the "== name" lines as they are and change what's under them
+// Put **two stars** around words to make them bold
+// Lines starting with // are notes and don't show on the page
+
+== title
+EVERYDAY ABSTRACTION
+
+== instructor
+Barbara Campbell Thomas
+
+== tagline
+Art is all around you
+
+== date
+Thursday, December 17, 2026, 9 AM Central
+
+== price
+**$10** gets you in the workshop + a **whole month of NOOK**
+
+== button
+Join the NOOK today
+
+== button link
+https://quiltynook.zakfoster.com/plans/1464719?bundle_token=2954b10c21b982817b19b8211017134c&utm_source=manual
+
+== under button
+$10 USD a month. Cancel anytime.
+
+== description
+In EVERYDAY ABSTRACTION, Barbara Campbell Thomas invites you to explore abstraction through **play and invention**. Together we'll consider **matrilineal abstraction**, a way of working that finds inventive potential in the **practical, often humble, objects** of our domestic lives. With scissors, glue, cereal boxes, and the week's most interesting junk mail, you'll discover how much possibility passes through your hands every day.
+
+== learn
+- What **matrilineal abstraction** is and how it can feed your practice
+- How to find **shape, color, and pattern** in everyday paper ephemera
+- **Playful approaches to collage** that spark invention
+
+== grow
+- **Loosen up and play** without needing a plan
+- Build a **sketchbook of ideas** to carry into quilts, paintings, or collage
+- See daily life as a **steady source of inspiration**
+
+== perfect for you
+- Have looked at abstract art and thought, **"I don't get it"**
+- Quilt and want to explore **improvisation and composition** from a new angle
+- Love **collage, paper**, and saving interesting scraps "just in case"
+- Feel creatively stuck and need a **low-pressure way back into play**
+
+== bio
+Barbara Campbell Thomas is an abstract painter, mixed-media artist, and teacher in North Carolina, where she directs the School of Art at UNC Greensboro. Her layered, deeply physical works bring **geometric abstraction** together with **collage and complex fabric piecing**. **Her mother taught her to quilt**, and Barbara sees her practice as a form of matrilineal abstraction, making her an ideal guide for finding art in the materials of home. She is currently preparing her **first museum solo exhibition**, opening at the Susquehanna Museum of Art in 2027.
+
+== supplies
+- scissors
+- glue
+- pencil with eraser
+- mid-sized sketchbook or small stack of paper, 5"x8" or bigger
+- 2-3 cardboard food boxes (cereal, crackers)
+- the week's most interesting junk mail (circulars, envelopes, postcards)
+
+== time zones
+- New York: 10 AM ET
+- Chicago: 9 AM CT
+- Denver: 8 AM MT
+- Los Angeles: 7 AM PT
+- London: 3 PM GMT
+- Berlin: 4 PM CET
+- Auckland: 4 AM NZDT (December 18)
+- Melbourne: 2 AM AEDT (December 18)
+- Perth: 11 PM AWST
+
+== faqs
+Q: Is there a recording?
+A: Yes! It’s usually available within 24 hours of live workshop
+Q: Can I cancel at anytime?
+A: Absolutely! No membership commitment (but you might decide to stick around a bit!)
+Q: Do I need to be an experienced quilter to join?
+A: The NOOK welcomes ALL skill levels, from beginners to seasoned quilters. You’ll find resources to learn and grow at your own pace.
+Q: How does the NOOK support BIPOC, LGBTQ+, and neurodivergent members?
+A: Our diversity is our strength, and we work to make sure everyone feels invited, welcomed, and valued in the NOOK. We regularly invite queer makers, makers of color, and neurodivergent makers to lead workshops and guide the direction of our community. We've set aside private rooms for BIPOC and LGBTQ+ makers to connect, and neurodivergence is frequently woven throughout many of our conversations.
+Q: What makes the NOOK different from other online quilting communities?
+A: The NOOK focuses on fostering deep connections, creative exploration, and a supportive, non-judgmental atmosphere where everyone can thrive. It’s more than just a learning space; it’s a collaborative and vibrant community.

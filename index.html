@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quilty Nook workshop</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+body{margin:0;font-family:'Space Grotesk',sans-serif;color:#18282C;background:#F2EDE4;overflow-x:hidden;overflow-wrap:break-word}
+a{color:#1D4E5C}a:hover{color:#0E2A33}
+main{max-width:680px;margin:0 auto;padding:64px 24px 96px;display:flex;flex-direction:column;gap:88px}
+section{display:flex;flex-direction:column;gap:20px}
+p,h1,h2,ul{margin:0}
+.mono{font-family:'Space Mono',monospace}
+.title{font-size:clamp(34px,11vw,64px);line-height:1.1;margin-bottom:8px}
+.by{font-size:18px;line-height:1.7}
+h1{font-size:clamp(22px,6.6vw,30px);line-height:1.15;font-weight:500;letter-spacing:-.02em}
+h2{font-size:30px;line-height:1.2;font-weight:500}
+.text{font-size:19px;line-height:1.7}.lead{font-size:21px}
+ul.list{padding-left:20px;display:flex;flex-direction:column;gap:10px;font-size:18px;line-height:1.6}
+.button{align-self:flex-start;padding:12px 22px;border:1px solid #1D4E5C;border-radius:4px;font-size:22px;font-weight:500;line-height:1.3;text-decoration:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 60' preserveAspectRatio='none'%3E%3Cpath d='M13 19C90 12 200 18 286 14L19 31C110 27 210 33 289 28L15 45C100 40 195 47 278 42' fill='none' stroke='%23FFD60A' stroke-opacity='0.7' stroke-width='15' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.under{margin-top:-12px}
+img{display:block;height:auto}
+.art{width:100%}
+.below{margin:36px 0 -32px}.above{margin:-32px 0 36px}
+.supplies{background:#E5DDCF;border-radius:4px;padding:32px 28px 18px}
+.supplies h2{margin-bottom:20px;font-size:clamp(28px,8.5vw,40px);line-height:1.1;font-weight:700;text-transform:uppercase}
+.supplies ul{padding:0;list-style:none;font-size:19px;line-height:1.5}
+.supplies li{display:flex;gap:16px;padding:14px 0;border-top:2px dashed #AFA593}
+.supplies li::before{content:"";flex:none;width:14px;height:14px;margin-top:7px;border:2px solid #18282C}
+.zones{padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:16px;line-height:1.6}
+.faqs{font-size:18px;line-height:1.6;border-bottom:1px solid #9AA8A8}
+details{border-top:1px solid #9AA8A8}
+summary{cursor:pointer;padding:14px 0;font-weight:700}
+details p{padding-bottom:16px}
+.ask{margin-top:48px;font-size:17px;line-height:1.7}
+.sig{width:136px;margin-top:36px}.gif{width:70%;margin-top:36px}
+@media (max-width:520px){main{padding:36px 20px 64px}}
+</style>
+</head>
+<body>
+<main id="page"></main>
+<script>
+// Layout only. Monthly changes go in content.txt
+const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+
+function parse(text){
+  const out = {}; let key = null;
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line || line.startsWith('//')) continue;
+    if (line.startsWith('==')) { key = line.slice(2).trim().toLowerCase(); out[key] = []; }
+    else if (key) out[key].push(line);
+  }
+  return out;
+}
+
+function render(c){
+  const one = k => (c[k] || []).join(' ');
+  const paras = (k, cls) => (c[k] || []).map(l => `<p class="${cls}">${rich(l)}</p>`).join('');
+  const items = k => (c[k] || []).map(l => l.replace(/^-\s*/, ''));
+  const list = k => `<ul class="list">${items(k).map(i => `<li>${rich(i)}</li>`).join('')}</ul>`;
+  const join = `<a class="button" href="${esc(one('button link'))}">${rich(one('button'))}</a><p class="text under">${rich(one('under button'))}</p>`;
+  const art = (file, alt, pos, tilt) => `<img class="art ${pos}" src="images/${file}" alt="${esc(alt)}" style="transform:rotate(${tilt}deg)">`;
+
+  const faqs = []; for (const l of c.faqs || []) {
+    if (/^q:/i.test(l)) faqs.push({q: l.slice(2).trim(), a: []});
+    else if (faqs.length) faqs[faqs.length-1].a.push(l.replace(/^a:\s*/i, ''));
+  }
+  const zones = items('time zones').map(z => {
+    const i = z.indexOf(':'); return `<li><b>${esc(z.slice(0, i+1))}</b>${esc(z.slice(i+1))}</li>`; }).join('');
+  const title = one('title'), who = one('instructor');
+  document.title = `${title} with ${who}`;
+
+  document.getElementById('page').innerHTML = `
+  <section>
+    <div><p class="mono title">${esc(title)}</p><p class="mono by">with ${esc(who)}</p></div>
+    <h1 class="mono">${rich(one('tagline'))}</h1>
+    <p class="text"><a href="#time-zones">${esc(one('date'))}</a><br>${rich(one('price'))}</p>
+    ${join}
+    ${art('hero.jpg', title, 'below', -1)}
+  </section>
+  <section>${paras('description','text lead')}${art('heart.jpg','Artwork','below',1.2)}</section>
+  <section><h2>What you'll learn:</h2>${list('learn')}</section>
+  <section><h2>How you'll grow:</h2>${list('grow')}</section>
+  <section>${art('tamaqua.jpg','Artwork','above',-.8)}<h2>This workshop is perfect for you if you:</h2>${list('perfect for you')}</section>
+  <section>${join}</section>
+  <section>${art('headshot.jpg', who, 'above', 1.5)}<h2>Meet your instructor</h2>${paras('bio','text')}</section>
+  <section>
+    <div class="supplies"><h2 class="mono">Supply list</h2><ul>${items('supplies').map(i => `<li><span>${rich(i)}</span></li>`).join('')}</ul></div>
+    ${art('smalltalk.jpg','Artwork','below',-1)}
+  </section>
+  <section id="time-zones"><h2>Time zones</h2><ul class="mono zones">${zones}</ul></section>
+  <section>${join}</section>
+  <section>
+    <h2>FAQs</h2>
+    <div class="faqs">${faqs.map(f => `<details><summary>${rich(f.q)}</summary><p>${rich(f.a.join(' '))}</p></details>`).join('')}</div>
+    <p class="ask"><b>Got any questions?</b> I’m happy to help! <a href="mailto:zak@zakfoster.com?subject=Question%20about%20NOOK%20workshop">Send me an email</a> and I’ll get back to you personally &lt;3</p>
+    <img class="sig" src="images/signature.png" alt="Zak">
+    <img class="gif" src="images/zak.gif" alt="Zak making a call me gesture at the camera">
+  </section>`;
+  if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+}
+
+fetch('content.txt', {cache: 'no-cache'})
+  .then(r => { if (!r.ok) throw new Error(); return r.text(); })
+  .then(t => render(parse(t)))
+  .catch(() => { document.getElementById('page').textContent = 'This page could not load. Please refresh.'; });
+</script>
+</body>
+</html>
