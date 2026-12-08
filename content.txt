@@ -64,8 +64,8 @@ Barbara Campbell Thomas is an abstract painter, mixed-media artist, and teacher 
 - Los Angeles: 7 AM PT
 - London: 3 PM GMT
 - Berlin: 4 PM CET
-- Auckland: 4 AM NZDT (December 18)
-- Melbourne: 2 AM AEDT (December 18)
+- Auckland: 4 AM NZDT (Dec 18)
+- Melbourne: 2 AM AEDT (Dec 18)
 - Perth: 11 PM AWST
 
 == faqs
