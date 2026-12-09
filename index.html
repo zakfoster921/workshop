@@ -53,10 +53,10 @@ details p{padding-bottom:16px}
 #faq{margin-top:-40px}
 .sig{margin-top:-8px}
 .nook{display:flex;flex-direction:column;gap:56px;padding:44px 26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 350 1000' preserveAspectRatio='none'%3E%3Cpath d='M6 9C90 5 220 12 345 7M343 4C347 300 340 700 344 996M347 992C230 997 100 990 4 995M6 997C3 700 9 300 5 6' fill='none' stroke='%2318282C' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat}
-.nook .segue{margin-bottom:-32px}
+.nook .segue{gap:8px;margin-bottom:-40px}.nook .segue p{line-height:1.4}.nook ul.list{gap:6px;line-height:1.45}
 .quotes{gap:28px}.quotes figure{margin:0;display:flex;flex-direction:column;gap:14px}.quotes img{max-width:100%}.quotes p{font-size:19px;line-height:1.45}
 .ask{margin-top:48px;font-size:17px;line-height:1.7}
-.sig{width:136px}.gif{width:70%;margin-top:36px}
+.sig{width:116px}.gif{width:70%;margin-top:36px}
 @media (max-width:520px){main{padding:36px 20px 64px}.join{align-items:center;text-align:center}.join .button{align-self:center}}
 </style>
 </head>
@@ -114,7 +114,7 @@ function render(c){
   </section>
   <section id="time-zones"><h2>Time zones</h2><p class="when">When we start, around the world:</p><ul class="mono zones">${zones}</ul></section>
   <div class="nook">
-    <section class="segue"><h2>What you get in the NOOK</h2>${paras('nook intro','text lead')}</section>
+    <section class="segue"><h2>Inside the NOOK</h2>${paras('nook intro','text lead')}</section>
     <section>${list('nook gets')}</section>
     <section class="quotes"><h2>What members say</h2>${members}</section>
   </div>
