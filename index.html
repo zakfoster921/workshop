@@ -47,6 +47,11 @@ img{display:block;height:auto}
 details{border-top:1px solid #9AA8A8}
 summary{cursor:pointer;padding:14px 0;font-weight:700}
 details p{padding-bottom:16px}
+.rec{margin-top:-4px;font-size:17px;line-height:1.5}
+.faqs+.join{margin-top:20px}
+.nook{display:flex;flex-direction:column;gap:56px;padding:44px 26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 350 1000' preserveAspectRatio='none'%3E%3Cpath d='M6 9C90 5 220 12 345 7M343 4C347 300 340 700 344 996M347 992C230 997 100 990 4 995M6 997C3 700 9 300 5 6' fill='none' stroke='%2318282C' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.nook .segue{margin-bottom:-32px}
+.quotes{gap:28px}.quotes figure{margin:0}
 .ask{margin-top:48px;font-size:17px;line-height:1.7}
 .sig{width:136px;margin-top:36px}.gif{width:70%;margin-top:36px}
 @media (max-width:520px){main{padding:36px 20px 64px}.join{align-items:center;text-align:center}.join .button{align-self:center}}
@@ -75,7 +80,7 @@ function render(c){
   const paras = (k, cls) => (c[k] || []).map(l => `<p class="${cls}">${rich(l)}</p>`).join('');
   const items = k => (c[k] || []).map(l => l.replace(/^-\s*/, ''));
   const list = k => `<ul class="list">${items(k).map(i => `<li>${rich(i)}</li>`).join('')}</ul>`;
-  const join = `<div class="join"><a class="button" href="${esc(one('button link'))}">${rich(one('button'))}</a><p class="text under">${(c['under button'] || []).map(rich).join('<br>')}</p></div>`;
+  const join = extra => `<div class="join"><a class="button" href="${esc(one('button link'))}">${rich(one('button'))}</a><p class="text under">${(c['under button'] || []).map(rich).join('<br>')}</p>${extra || ''}</div>`;
   const art = (file, alt, pos, tilt) => `<img class="art ${pos}" src="images/${file}" alt="${esc(alt)}" style="transform:rotate(${tilt}deg)">`;
 
   const faqs = []; for (const l of c.faqs || []) {
@@ -84,6 +89,7 @@ function render(c){
   }
   const zones = items('time zones').map(z => {
     const i = z.indexOf(':'); return `<li><b>${esc(z.slice(0, i+1))}</b>${esc(z.slice(i+1))}</li>`; }).join('');
+  const members = items('members').map(l => { const [f, ...a] = l.split('|'); return `<figure><img src="images/${esc(f.trim())}" alt="${esc(a.join('|').trim())}" style="width:100%"></figure>`; }).join('');
   const title = one('title'), who = one('instructor');
   document.title = `${title} with ${who}`;
 
@@ -92,24 +98,27 @@ function render(c){
     <div><p class="mono title">${esc(title)}</p><p class="mono by">with ${esc(who)}</p></div>
     <h1 class="mono">${rich(one('tagline'))}</h1>
     <div><p class="text mono date"><a href="#time-zones">${esc(one('date'))}</a></p>${paras('price','text')}</div>
-    ${join}
+    ${join(`<p class="text rec">${rich(one('recording line'))}</p>`)}
     ${art('hero.jpg', title, 'below', -1)}
   </section>
   <section>${paras('description','text lead')}${art('heart.jpg','Artwork','below',1.2)}</section>
   <section><h2>What you'll learn:</h2>${list('learn')}${art('medallion.jpg','Artwork','below',-1)}</section>
-  <section><h2>How you'll grow:</h2>${list('grow')}</section>
-  <section>${art('tamaqua.jpg','Artwork','above',-.8)}<h2>This workshop is perfect for you if you:</h2>${list('perfect for you')}</section>
-  <section>${join}</section>
-  <section>${art('headshot.jpg', who, 'above', 1.5)}<h2>Meet your instructor</h2>${paras('bio','text')}</section>
+  <section><h2>This workshop is perfect for you if you:</h2>${list('perfect for you')}</section>
+  <section>${art('headshot.jpg', who, 'above', 1.5)}<h2>Meet your instructor</h2>${paras('bio','text')}${art('tamaqua.jpg','Artwork','below',-.8)}</section>
   <section>
     <div class="supplies"><h2>What you'll need</h2><ul>${items('supplies').map(i => `<li><span>${rich(i)}</span></li>`).join('')}</ul></div>
     ${art('smalltalk.jpg','Artwork','below',-1)}
   </section>
   <section id="time-zones"><h2>Time zones</h2><p class="when">When we start, around the world:</p><ul class="mono zones">${zones}</ul></section>
-  <section>${join}</section>
+  <div class="nook">
+    <section class="segue">${paras('nook intro','text lead')}</section>
+    <section><h2>What you get in the NOOK</h2>${list('nook gets')}</section>
+    <section class="quotes"><h2>What members say</h2>${members}</section>
+  </div>
   <section>
     <h2>FAQs</h2>
     <div class="faqs">${faqs.map(f => `<details><summary>${rich(f.q)}</summary><p>${rich(f.a.join(' '))}</p></details>`).join('')}</div>
+    ${join()}
     <p class="ask"><b>Got any questions?</b> I’m happy to help! <a href="mailto:zak@zakfoster.com?subject=Question%20about%20NOOK%20workshop">Send me an email</a> and I’ll get back to you personally &lt;3</p>
     <img class="sig" src="images/signature.png" alt="Zak">
     <img class="gif" src="images/zak.gif" alt="Zak making a call me gesture at the camera">

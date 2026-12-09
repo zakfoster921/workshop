@@ -28,6 +28,9 @@ https://quiltynook.zakfoster.com/plans/1464719?bundle_token=2954b10c21b982817b19
 $10 USD a month
 Cancel anytime
 
+== recording line
+Can't make it live? The recording is usually ready within 24 hours.
+
 == description
 In EVERYDAY ABSTRACTION, Barbara Campbell Thomas invites you to explore abstraction through **play and invention**. Together we'll consider **matrilineal abstraction**, a way of working that finds inventive potential in the **practical, often humble, objects** of our domestic lives. With scissors, glue, cereal boxes, and the week's most interesting junk mail, you'll discover how much possibility passes through your hands every day.
 
@@ -35,11 +38,6 @@ In EVERYDAY ABSTRACTION, Barbara Campbell Thomas invites you to explore abstract
 - What **matrilineal abstraction** is and how it can feed your practice
 - How to find **shape, color, and pattern** in everyday paper ephemera
 - **Playful approaches to collage** that spark invention
-
-== grow
-- **Loosen up and play** without needing a plan
-- Build a **sketchbook of ideas** to carry into quilts, paintings, or collage
-- See daily life as a **steady source of inspiration**
 
 == perfect for you
 - Have looked at abstract art and thought, **"I don't get it"**
@@ -57,6 +55,22 @@ Barbara Campbell Thomas is an abstract painter, mixed-media artist, and teacher 
 - mid-sized sketchbook or small stack of paper, 5"x8" or bigger
 - 2-3 cardboard food boxes (cereal, crackers)
 - the week's most interesting junk mail (circulars, envelopes, postcards)
+
+== nook intro
+This workshop lives inside the **NOOK**, our online community of makers. Here's what else is waiting for you there.
+
+== nook gets
+- **Virtual sewing circles** nearly every day
+- **Monthly creative challenges**
+- The **Community Closet**, like a thrift store where everything is free
+- **Workshop recordings** you can watch anytime
+- Daily inspiration and **warm, supportive quilters** to keep you motivated
+
+== members
+// one per line: image file in images/ | description for screen readers
+- quote-laura.png | Laura Simpson, NOOK member: I was a bit nervous to join the NOOK as I'm brand new to quilting, but I'm so glad I took the plunge. Everyone here has been so friendly and supportive, and it's so inspiring to see so many different styles and processes. Overall this community feels so joyful and encouraging, and I'm amazed how quickly I've felt safe to share the personal things (especially as an introvert). It's really opened up my creative world wonderfully.
+- quote-sylvia.png | Sylvia Alexander, NOOK member: Ways to connect with other humans who have totally creative styles from me. Moments of incredible insight when another artist shares their secrets and bares their vulnerabilities. Lasting friendships via the World Wide Web! We must just keep going and helping each other.
+- quote-radha.png | Radha Weaver, NOOK member: For me the NOOK feels like the best possible classroom where I'm both a student and teacher. Zak has created a safe space for the creative mind to explore and experiment, and has attracted a group of wonderful humans who show up without judgement and accept you for who you are.
 
 == time zones
 - New York: 10 AM ET
