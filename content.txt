@@ -63,11 +63,11 @@ In addition to the workshop, your **membership** gets you:
 - **50+ workshop recordings** you can watch anytime
 - Daily inspiration and **warm, supportive quilters** to keep you motivated
 
-== members
-// one per line: header image in images/ | header width in px | name for screen readers | the quote (**bold** works)
-- quote-laura-head.png | 261 | Laura Simpson (she/her), NOOK member | **I was a bit nervous** to join the NOOK as I’m brand new to quilting, but I’m so glad I took the plunge. Overall **this community feels so joyful and encouraging**, and I’m amazed how quickly I’ve felt safe to share the personal things (especially as an introvert). **It’s really opened up my creative world wonderfully.**
-- quote-sylvia-head.png | 210 | Sylvia Alexander, NOOK member | **Moments of incredible insight** when another artist shares their secrets and bares their vulnerabilities. **Lasting friendships** via the World Wide Web!
-- quote-radha-head.png | 322 | Radha Weaver (she/her), NOOK member | For me the NOOK feels like **the best possible classroom** where I’m both a student and teacher. Zak has created a **safe space for the creative mind** to explore and experiment, and has attracted a group of wonderful humans who **show up without judgement** and accept you for who you are.
+== nook link
+Learn more about the NOOK →
+
+== nook link url
+https://zakfoster921.github.io/nook-main/
 
 == time zones
 - New York: 10 AM ET

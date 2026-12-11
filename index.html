@@ -54,7 +54,7 @@ details p{padding-bottom:16px}
 .sig{margin-top:-8px}
 .nook{display:flex;flex-direction:column;gap:56px;padding:44px 26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 350 1000' preserveAspectRatio='none'%3E%3Cpath d='M6 9C90 5 220 12 345 7M343 4C347 300 340 700 344 996M347 992C230 997 100 990 4 995M6 997C3 700 9 300 5 6' fill='none' stroke='%2318282C' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .nook .segue{gap:8px;margin-bottom:-40px}.nook .segue p{line-height:1.4}.nook ul.list{gap:6px;line-height:1.45}
-.quotes{gap:28px}.quotes figure{margin:0;display:flex;flex-direction:column;gap:14px}.quotes img{max-width:100%}.quotes p{font-size:19px;line-height:1.45}
+.more{margin-top:-28px}.more a{color:#18282C;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .ask{margin-top:48px;font-size:17px;line-height:1.7}
 .sig{width:116px}.gif{width:70%;margin-top:36px}
 @media (max-width:520px){main{padding:36px 20px 64px}.join{align-items:center;text-align:center}.join .button{align-self:center}}
@@ -92,7 +92,6 @@ function render(c){
   }
   const zones = items('time zones').map(z => {
     const i = z.indexOf(':'); return `<li><b>${esc(z.slice(0, i+1))}</b>${esc(z.slice(i+1))}</li>`; }).join('');
-  const members = items('members').map(l => { const [f, w, alt, ...t] = l.split('|'); return `<figure><img src="images/${esc(f.trim())}" alt="${esc(alt.trim())}" style="width:${parseInt(w)}px"><p>${rich(t.join('|').trim())}</p></figure>`; }).join('');
   const title = one('title'), who = one('instructor');
   document.title = `${title} with ${who}`;
 
@@ -116,7 +115,7 @@ function render(c){
   <div class="nook">
     <section class="segue"><h2>Inside the NOOK</h2>${paras('nook intro','text lead')}</section>
     <section>${list('nook gets')}</section>
-    <section class="quotes"><h2>What members say</h2>${members}</section>
+    <section class="more"><p class="text"><a href="${esc(one('nook link url'))}">${rich(one('nook link'))}</a></p></section>
   </div>
   <section id="faq">
     <h2>FAQs</h2>
