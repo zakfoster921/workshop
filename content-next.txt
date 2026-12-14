@@ -12,7 +12,7 @@ BANNER YEAR
 Rachel Mims
 
 == tagline
-Stitch a banner for the year ahead ✨
+Stitch a banner you'll come back to all year long ✨
 
 == date
 // date from Notion, time from your calendar
