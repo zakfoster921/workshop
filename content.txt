@@ -4,16 +4,16 @@
 // Lines starting with // are notes and don't show on the page
 
 == title
-EVERYDAY ABSTRACTION
+BANNER YEAR
 
 == instructor
-Barbara Campbell Thomas
+art therapist Rachel Mims
 
 == tagline
-Art is all around you ✨
+A reminder for the year ahead ✨
 
 == date
-Thu Dec 17 @ 9 am CT
+Wed Jan 6 @ 11 am CT
 
 == price
 // optional line under the date, leave empty to hide it
@@ -29,29 +29,46 @@ https://quiltynook.zakfoster.com/plans/1464719?bundle_token=2954b10c21b982817b19
 Cancel anytime
 
 == description
-In EVERYDAY ABSTRACTION, Barbara Campbell Thomas invites you to explore abstraction through **play and invention**. Together we'll consider **matrilineal abstraction**, a way of working that finds inventive potential in the **practical, often humble, objects** of our domestic lives. With scissors, glue, cereal boxes, and the week's most interesting junk mail, you'll discover how much possibility passes through your hands every day.
+In BANNER YEAR, Rachel Mims invites you to slow down and make a **personal year banner** from fabric or paper, with color, words, and imagery.
+What do you want to **remember**, and what would you like to **invite into your life** in the year ahead?
+Together we'll reflect, play with materials, and think about the new year in a way that goes **beyond traditional resolutions**.
+No previous art experience is needed.
 
 == learn
-- What **matrilineal abstraction** is and how it can feed your practice
-- How to find **shape, color, and pattern** in everyday paper ephemera
-- **Playful approaches to collage** that spark invention
+- How to turn **memories and hopes** into color, words, and imagery
+- **Simple mixed-media techniques** with fabric, paper, paint, and collage
+- A **reflective, playful way** to look at the year ahead
 
 == perfect for you
-- Have looked at abstract art and thought, **"I don't get it"**
-- Quilt and want to explore **improvisation and composition** from a new angle
-- Love **collage, paper**, and saving interesting scraps "just in case"
-- Feel creatively stuck and need a **low-pressure way back into play**
+- Want to **reflect on the year behind you** without a long list of resolutions
+- Are curious about **mixed media and art journaling**, with no experience needed
+- Could use a **slow, creative pause** at the start of the new year
 
 == bio
-Barbara Campbell Thomas is an abstract painter, mixed-media artist, and teacher in North Carolina, where she directs the School of Art at UNC Greensboro. Her layered, deeply physical works bring **geometric abstraction** together with **collage and complex fabric piecing**. **Her mother taught her to quilt**, and Barbara sees her practice as a form of matrilineal abstraction, making her an ideal guide for finding art in the materials of home. She is currently preparing her **first museum solo exhibition**, opening at the Susquehanna Museum of Art in 2027.
+Rachel Mims is an artist, board-certified art therapist, and educator who explores the intersection of **creativity, identity, and personal growth**. With **more than a decade of experience** bringing art and mental health together, she creates approachable experiences that help people explore ideas, **navigate transitions**, and connect with themselves. She is the founder of **Wild Free Art**, where people of all artistic backgrounds are encouraged to use creativity for exploration, connection, and well-being. Rachel is currently living in Barcelona, Spain, and her work with life's transitions makes her an ideal guide for starting the year with intention.
 
 == supplies
+- paper
+- paints, markers, or colored pencils
 - scissors
-- glue
-- pencil with eraser
-- mid-sized sketchbook or small stack of paper, 5"x8" or bigger
-- 2-3 cardboard food boxes (cereal, crackers)
-- the week's most interesting junk mail (circulars, envelopes, postcards)
+- glue stick
+- collage materials
+- string, ribbon, or yarn
+- fabric scraps
+- sewing kit
+- optional: stamps, stickers, washi tape
+
+== supplies note
+Use whatever art supplies you already have.
+
+== caption 2
+Zak will be sharing his own year banners in this workshop too: 2019, 2020 and 2021
+
+== caption 3
+Zak's year banners, 2022 to 2024
+
+== blend images
+yes
 
 == nook intro
 In addition to the workshop, your **membership** gets you:
@@ -70,15 +87,15 @@ Learn more about the NOOK →
 https://zakfoster921.github.io/nook-main/
 
 == time zones
-- New York: 10 AM ET
-- Chicago: 9 AM CT
-- Denver: 8 AM MT
-- Los Angeles: 7 AM PT
-- London: 3 PM GMT
-- Berlin: 4 PM CET
-- Auckland: 4 AM NZDT (Dec 18)
-- Melbourne: 2 AM AEDT (Dec 18)
-- Perth: 11 PM AWST
+- New York: 12 PM ET
+- Chicago: 11 AM CT
+- Denver: 10 AM MT
+- Los Angeles: 9 AM PT
+- London: 5 PM GMT
+- Berlin: 6 PM CET
+- Auckland: 6 AM NZDT (Jan 7)
+- Melbourne: 4 AM AEDT (Jan 7)
+- Perth: 1 AM AWST (Jan 7)
 
 == faqs
 Q: Is there a recording?
